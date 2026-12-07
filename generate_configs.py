@@ -359,4 +359,4 @@ init_density: un or dem
 
 
 if __name__ == "__main__":
-    configs_c_sweep_for_bistability()
+    configs_nr_sweep_for_bistability()

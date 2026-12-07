@@ -308,4 +308,4 @@ bash server_run.sh "configs/{run_name}.txt"
 
 
 if __name__ == "__main__":
-    slurm_c_sweep_for_bistability()
+    slurm_nr_sweep_for_bistability()

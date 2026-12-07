@@ -13,24 +13,39 @@ declare -A c_lmh_table=(
     ["9"]="0.5 0.5 0.5"
 )
 
-for run_path in $(ls "/home/matvei/bachelor-thesis/c-slide-sym-ref/q2/dt1e-05/nr100000/dem/"); do
+# for run_path in $(ls "/home/matvei/bachelor-thesis/c-slide-sym-ref/q2/dt1e-05/nr100000/dem/"); do
+#     echo Run path is: $run_path
+#     run_name=$(basename $run_path)
+#     echo Run name is: $run_name
+# 
+#     c=${run_name#*_c}
+#     c=${c%%_*}
+# 
+#     echo "c = $c"
+#     echo "${c_lmh_table[$c]}"
+#     read -r l m h <<< "${c_lmh_table[$c]}"
+# 
+#     echo "l = $l"
+#     echo "m = $m"
+#     echo "h = $h"
+# 
+# 
+#     python plot_tripple_diffusion.py configs/$run_name.txt -tph $h -tpl $m -rf c-slide-sym-ref/q2/dt1e-05/nr100000/dem/
+#     # check if the animations for this run have already been generated
+#     # if [ "$(ls runs/$run_name/animations)" ]; then
+#     #     printf "$run_name already has animations\n\n"
+#     # else
+#     #     printf "$run_name does not have animations yet\n\n"
+#     #     python plot_tripple_diffusion.py configs/$run_name.txt
+#     # fi
+# done
+
+for run_path in $(ls "/home/matvei/bachelor-thesis/runs"); do
     echo Run path is: $run_path
     run_name=$(basename $run_path)
     echo Run name is: $run_name
 
-    c=${run_name#*_c}
-    c=${c%%_*}
-
-    echo "c = $c"
-    echo "${c_lmh_table[$c]}"
-    read -r l m h <<< "${c_lmh_table[$c]}"
-
-    echo "l = $l"
-    echo "m = $m"
-    echo "h = $h"
-
-
-    python plot_tripple_diffusion.py configs/$run_name.txt -tph $h -tpl $m -rf c-slide-sym-ref/q2/dt1e-05/nr100000/dem/
+    python plot_tripple_diffusion.py configs/$run_name.txt
     # check if the animations for this run have already been generated
     # if [ "$(ls runs/$run_name/animations)" ]; then
     #     printf "$run_name already has animations\n\n"
