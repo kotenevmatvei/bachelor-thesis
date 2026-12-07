@@ -229,7 +229,7 @@ def configs_c_sweep_for_bistability():
     for boundary in ["per", "ref"]:
         for init in ["dem", "un"]:
             for c_val in c_list:
-                for iter in range(1, 11):
+                for iter in range(1, 6):
                     run_name = (
                         f"pow_sym_{boundary}_init-{init}_q2_c{c_val}_dt1e-05_"
                         f"nr100000_rs0_bins100_cnts-step1000_iter{iter}"
