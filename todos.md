@@ -318,7 +318,7 @@ days left: 16
 ## Final goals:
 
 - [ ] text
-    - [ ] introduction
+    - [ ] introduction -> 2 days
     - [ ] 2-species recap ? -> 1 day
     - [ ] stability analysis -> 1 day
         - [x] theory -> 1 day
@@ -327,7 +327,7 @@ days left: 16
         - [ ] theory -> 1 day
         - [ ] simulation results -> 1 day
     - [ ] 3 levels stationary states 
-        - [ ] theory -> 1 day
+        - [x] theory -> 1 day
         - [ ] simulation results -> 1 day
     - [ ] conclusion -> 1 days
 
@@ -350,10 +350,12 @@ days left: 16
         - [ ] 3-levels stationary solution -> 1 day
 
 - [ ] plot m and h predictions for three peaks and all c's
+- [ ] theory for q=3 demixed levels???
+- [ ] Cahn-Hilliard for two-level solutions??
 
 ## Questions
-- [ ] how detailed must the calculations in the thesis be?
-- [ ] simulating finite sensing radius at the boundaries?
+- [x] how detailed must the calculations in the thesis be?
+- [x] simulating finite sensing radius at the boundaries?
 - [ ] does linear stability of constant total density imply actual constant density?
 - [ ] 
 
