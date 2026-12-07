@@ -1,5 +1,6 @@
 import os
 
+
 def generate_c_sweep():
     q3_c = [
         1,
@@ -289,7 +290,10 @@ def slurm_nr_sweep_for_bistability():
     for init in ["dem", "un"]:
         for nr_val in nr_list:
             for iter in range(1, 6):
-                run_name = f"pow_sym_ref_init-{init}_q2_c7_dt0.00001_nr{nr_val}_rs0_bins100_cnts-step1000"
+                run_name = (
+                    f"pow_sym_ref_init-{init}_q2_c7_dt0.00001_nr{nr_val}_rs0_"
+                    f"bins100_cnts-step1000_iter{iter}"
+                )
                 content = f"""#!/bin/bash
 
 #SBATCH --nodes=1
