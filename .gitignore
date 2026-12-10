@@ -27,4 +27,5 @@ slurm/*.err
 *.zip
 *.avi
 *.mp4
-*.directory
+c-slide-sym-per-iters
+c-slide-sym-ref-iters

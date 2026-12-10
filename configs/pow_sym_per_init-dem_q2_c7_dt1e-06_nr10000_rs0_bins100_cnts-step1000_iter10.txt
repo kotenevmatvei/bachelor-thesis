@@ -11,7 +11,7 @@ d 1
 n_t 35000000
 n_realizations 10000
 n_bins 100
-c 6
+c 7
 q 2
 rs 0
 cnts_timestep 1000
