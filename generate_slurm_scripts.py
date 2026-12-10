@@ -229,11 +229,11 @@ def slurm_c_sweep_for_bistability():
         11,
         12,
     ]
-
-    for boundary in ["per", "ref"]:
-        for init in ["dem", "un"]:
+    c_list = [5.7, 5.8, 5.9, 6.1, 6.2, 6.3, 6.4, 6.5, 6.6, 6.7, 6.8, 6.9]
+    for boundary in ["per"]:
+        for init in ["dem"]:
             for c_val in c_list:
-                for iter in range(1, 6):
+                for iter in range(1, 2):
                     run_name = (
                         f"pow_sym_{boundary}_init-{init}_q2_c{c_val}_dt1e-05_nr100000_"
                         f"rs0_bins100_cnts-step1000_iter{iter}"
@@ -241,7 +241,6 @@ def slurm_c_sweep_for_bistability():
                     content = f"""#!/bin/bash
 
 #SBATCH --nodes=1
-#SBATCH --partition=defq
 #SBATCH --ntasks=1
 #SBATCH --cpus-per-task=4
 #SBATCH --time=48:00:00
@@ -312,4 +311,4 @@ bash server_run.sh "configs/{run_name}.txt"
 
 
 if __name__ == "__main__":
-    slurm_nr_sweep_for_bistability()
+    slurm_c_sweep_for_bistability()
