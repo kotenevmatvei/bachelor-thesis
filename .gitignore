@@ -23,7 +23,7 @@ slurm/sprint-1
 slurm/*.out
 slurm/*.err
 
-
+*.directory
 *.zip
 *.avi
 *.mp4

@@ -363,7 +363,7 @@ days left: 16
 
 
 
-
+figure out, based on the maximierer of h, in which l family we live!
 
 
 
