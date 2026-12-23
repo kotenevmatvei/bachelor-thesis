@@ -29,3 +29,6 @@ slurm/*.err
 *.mp4
 c-slide-sym-per-iters
 c-slide-sym-ref-iters
+
+analysis
+analysis_samples
